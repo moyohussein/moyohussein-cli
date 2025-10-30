@@ -1,5 +1,5 @@
 {
-  "name": "moyohussein",
+  "name": "moyohussein-cli",
   "version": "1.0.0",
   "description": "A minimal CLI that prints my custom ASCII art picture — installable via curl",
   "type": "module",
@@ -22,7 +22,8 @@
     "ascii",
     "art",
     "cli",
-    "curl"
+    "curl",
+    "moyohussein"
   ],
   "author": "Hussein Abdulqohar",
   "license": "ISC",

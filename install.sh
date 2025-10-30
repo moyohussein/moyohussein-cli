@@ -4,7 +4,7 @@
 
 set -e
 
-BIN_NAME="moyohussein"
+BIN_NAME="moyohussein-cli"
 REPO="moyohussein/moyohussein-cli"
 INSTALL_DIR="/usr/local/bin"
 

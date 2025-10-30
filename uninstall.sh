@@ -2,10 +2,10 @@
 
 set -e
 
-BIN_NAME="moyohussein"
+BIN_NAME="moyohussein-cli"
 INSTALL_DIRS="/usr/local/bin $HOME/.local/bin"
 
-echo "🗑️  Uninstalling moyohussein..."
+echo "🗑️  Uninstalling moyohussein-cli..."
 
 for dir in $INSTALL_DIRS; do
   if [ -f "$dir/$BIN_NAME" ]; then
@@ -14,4 +14,4 @@ for dir in $INSTALL_DIRS; do
   fi
 done
 
-echo "Done. moyohussein has been uninstalled."
+echo "Done. moyohussein-cli has been uninstalled."
